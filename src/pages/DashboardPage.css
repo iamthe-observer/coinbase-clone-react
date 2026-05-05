@@ -1,0 +1,165 @@
+.dashboard-page {
+  background-color: var(--cb-gray-100);
+  min-height: calc(100vh - 68px);
+  padding: 40px 0 80px;
+}
+
+.dashboard-header {
+  margin-bottom: 32px;
+}
+
+.dashboard-header h1 {
+  font-size: 24px;
+  color: var(--cb-text-muted);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.portfolio-balance {
+  display: flex;
+  flex-direction: column;
+}
+
+.balance-value {
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.dashboard-content {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.tasks-main {
+  flex: 2;
+}
+
+.tasks-sidebar {
+  flex: 1;
+}
+
+.dashboard-card {
+  background-color: var(--cb-white);
+  border: 1px solid var(--cb-border);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+.card-header {
+  padding: 24px;
+  border-bottom: 1px solid var(--cb-border);
+}
+
+.card-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.empty-state {
+  padding: 60px 24px;
+  text-align: center;
+  color: var(--cb-text-muted);
+}
+
+.empty-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.empty-state h3 {
+  color: var(--cb-text-main);
+  margin-bottom: 8px;
+}
+
+.loading-state {
+  padding: 60px 24px;
+  text-align: center;
+  color: var(--cb-text-muted);
+}
+
+.tasks-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--cb-border);
+  transition: background-color 0.2s;
+}
+
+.task-item:last-child {
+  border-bottom: none;
+}
+
+.task-item:hover {
+  background-color: var(--cb-gray-100);
+}
+
+.task-info {
+  flex: 1;
+}
+
+.task-title {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.task-desc {
+  font-size: 14px;
+  color: var(--cb-text-muted);
+}
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.task-status {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--cb-text-muted);
+  background: var(--cb-gray-200);
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.btn-icon {
+  color: var(--cb-text-muted);
+  padding: 8px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.btn-icon:hover {
+  background-color: rgba(217, 37, 27, 0.1);
+  color: var(--cb-error);
+}
+
+.create-task-form {
+  padding: 24px;
+}
+
+.w-full {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .dashboard-content {
+    flex-direction: column;
+  }
+  .tasks-main, .tasks-sidebar {
+    width: 100%;
+  }
+}
